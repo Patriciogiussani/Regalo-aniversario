@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>❤️ Mi Paloma, Nuestro Primer Año ❤️</title>
+    <!-- Usamos una fuente más elegante -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌹</text></svg>">
+</head>
+
+<body>
+
+<!-- La caja de progreso ahora es un elemento fijo en la parte superior/derecha, no una sidebar. -->
+<header class="progress-box">
+    <div class="header-content">
+        <div class="progress-info">
+            <span class="progress-title">Progreso de Lectura</span>
+            <div class="progress-text">Paso <span id="stepCount">0 / 10</span></div>
+        </div>
+        <div class="progress-bar"><div id="progressFill"></div></div>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- CAPÍTULO 0: INTRO -->
+    <section class="chapter active" data-step="0">
+        <h2 class="ch-title">🌹 Una carta especial para Mi Paloma 🌹</h2>
+        <p class="ch-text intro-text">
+            Esta es la carta que escribí por nuestro primer aniversario. Para revelar cada parte, deberás completar una simple interacción romántica.
+        </p>
+        <p class="ch-instruction">Presioná "Comenzar" para que nuestra historia continúe.</p>
+        <button id="startBtn" class="action-btn start-btn">Comenzar a Leer</button>
+    </section>
+
+    <!-- CAPÍTULO 1: HOLD HEART (MANTENER PRESIONADO) -->
+    <section class="chapter" data-step="1">
+        <h2 class="ch-title">Mi Paloma Hermosa...</h2>
+        <p class="ch-text">
+            **Mi Paloma hermosa,**
+            <br><br>
+            Hoy cumplimos un año de novios… un año desde aquella noche del 22 de noviembre de 2024, esa noche que quedó grabada en mí como una marca de felicidad pura. No sé si alguna vez voy a poder explicarte por completo lo que sentí cuando te dije que te quería como mi novia, y vos dijiste que sí. Pero sé que ese día dividió mi vida en un antes y un después.
+        </p>
+        <p class="ch-instruction">Mantené presionado el corazón por 1.5 segundos para continuar</p>
+
+        <div class="hold-heart-container interaction-area">
+            <div class="hold-heart" id="heartHold">❤️</div>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 2: REVEAL BUTTON (CLICK SIMPLE) -->
+    <section class="chapter" data-step="2">
+        <h2 class="ch-title">Todo empezó a tener tu nombre.</h2>
+        <p class="ch-text">
+            Porque a partir de ahí, todo lo que soñaba, todo lo que deseaba, todo lo que buscaba… empezó a tener tu nombre.
+        </p>
+        <p class="ch-instruction">Hacé clic en el botón para seguir leyendo</p>
+        <div class="reveal-container interaction-area">
+            <button id="revealBtn2" class="action-btn reveal-btn">Continuar Capítulo</button>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 3: DRAG & DROP (ARRASTRAR) -->
+    <section class="chapter" data-step="3">
+        <h2 class="ch-title">El amor antes de la palabra.</h2>
+        <p class="ch-text">
+            Vos ya habías cambiado mi mundo mucho antes. Desde el momento en que nos conocimos, había algo en vos que me descolocó, que me atravesó, algo que todavía hoy me cuesta explicar con palabras. Y es que me enamoré de vos antes de tenerte, antes de que siquiera fueras mía.
+        </p>
+        <p class="ch-text">
+            Me enamoré de tu forma de reír, de esa manera tuya de mirar las cosas con una mezcla de ternura y curiosidad, de cómo incluso sin darte cuenta le das luz a cualquier lugar donde estás.
+        </p>
+        <p class="ch-instruction">Arrastrá la pieza para completar el primer capítulo de nuestra historia</p>
+
+        <div class="drag-area interaction-area">
+            <div id="draggablePiece" class="piece" draggable="true">🧩</div>
+            <div id="dropZone" class="drop-zone">¡Unir Aquí!</div>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 4: REVEAL BUTTON (CLICK SIMPLE) -->
+    <section class="chapter" data-step="4">
+        <h2 class="ch-title">Nuestra primera página.</h2>
+        <p class="ch-text">
+            Ese día, cuando te convertiste en mi novia, no fue el inicio de mis sentimientos; fue el día en que la vida me confirmó que todo lo que yo sentía estaba bien, que valía la pena, que era correspondido. Fue el día en que tuve la suerte de que la persona que yo más quería en el mundo me eligiera a mí también.
+        </p>
+        <p class="ch-text">
+            Me acuerdo también de esa carta que te escribí inspirada en **The Last Page de How I Met Your Mother**, y cómo esa serie —que tanto nos marcó— parecía cerrar un ciclo justo cuando nosotros abríamos uno completamente nuevo. Algo tan diferente a lo que pasa en la historia de la serie: ellos terminan, pero nosotros empezamos. **Esa noche fue la primera página de nuestro propio libro.**
+        </p>
+        <p class="ch-instruction">Hacé clic en el botón para seguir leyendo</p>
+        <div class="reveal-container interaction-area">
+            <button id="revealBtn4" class="action-btn reveal-btn">Abrir Nuevo Capítulo</button>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 5: SCRATCH (RASPAR) -->
+    <section class="chapter" data-step="5">
+        <h2 class="ch-title">La primera persona que me vio.</h2>
+        <p class="ch-text">
+            Acá quiero agregarte algo muy importante, algo que siento con el corazón entero:
+            <br>
+            Vos fuiste, Paloma, la primera persona fuera de mi familia que realmente me vio. Que realmente me valoró. Toda mi vida tuve la sensación de estar un poco de lado, de que mis gestos, mis buenas intenciones, mi forma de ser… pasaban desapercibidas. Mucha gente nunca entendió que yo soy bueno porque me nace, que mis detalles y mis cuidados no son una estrategia, son parte de mí.
+        </p>
+        <p class="ch-instruction">Raspá la superficie (con el dedo o el mouse) para revelar la continuación</p>
+
+        <div id="scratchArea" class="scratch-area interaction-area">
+            <canvas id="scratchCanvas"></canvas>
+            <div class="scratch-overlay">💖 ¡Raspar para revelar! 💖</div>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 6: HEART COLLECT (RECOLECCIÓN) -->
+    <section class="chapter" data-step="6">
+        <h2 class="ch-title">Me hiciste sentir importante.</h2>
+        <p class="ch-text">
+            Y vos… vos sí lo viste. Vos sí lo sentiste. Vos sí lo valoraste.
+            <br>
+            La manera en que me mirás, en la que agradecés lo que hago, en la que te emocionás por cosas que otros ignoraban… me hace sentir una felicidad que no puedo describir. Me hace sentir importante, querido, apreciado. Y eso, Paloma, para mí tiene un valor inmenso. Porque no solo disfruto hacerte feliz: disfruto aún más saber que vos lo ves, lo entendés, lo valorás de verdad.
+        </p>
+        <p class="ch-text">
+            Me pone muy contento que hayas sido vos —justo vos— la persona que puso atención en mí cuando nadie más lo hacía. La que me hizo sentir que ser como soy está bien, que mis gestos tienen sentido, que lo que doy no es en vano. Gracias por eso. Gracias por mirarme de verdad.
+        </p>
+        <p class="ch-instruction">Recolectá todos los 8 corazones que te envío (tocá o hacé clic) para continuar</p>
+
+        <div id="heartCollector" class="heart-grid interaction-area">
+            <div class="heart" data-collected="false">💗</div>
+            <div class="heart" data-collected="false">💗</div>
+            <div class="heart" data-collected="false">💗</div>
+            <div class="heart" data-collected="false">💗</div>
+            <div class="heart" data-collected="false">💗</div>
+            <div class="heart" data-collected="false">💗</div>
+            <div class="heart" data-collected="false">💗</div>
+            <div class="heart" data-collected="false">💗</div>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 7: REVEAL BUTTON (CLICK SIMPLE) -->
+    <section class="chapter" data-step="7">
+        <h2 class="ch-title">Mi lugar favorito.</h2>
+        <p class="ch-text">
+            Y, Paloma, ojalá nunca lleguemos a la última. Ojalá este sea un libro infinito, de esos que uno lee una y otra vez sin cansarse, porque cada capítulo trae algo hermoso. Porque con vos todo capítulo es distinto: viajamos, jugamos, nos reímos, compartimos tonterías, compartimos momentos profundos, sueños grandes, y también esos momentos chiquitos que para mí son los más valiosos, como cuando simplemente estamos juntos haciendo nada, pero igual siento que estoy en el mejor lugar del mundo.
+        </p>
+        <p class="ch-text center quote">
+            **Vos sos, de verdad, mi lugar favorito.**
+        </p>
+        <p class="ch-instruction">Hacé clic en el botón para seguir leyendo</p>
+        <div class="reveal-container interaction-area">
+            <button id="revealBtn7" class="action-btn reveal-btn">Seguir la Historia</button>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 8: REVEAL BUTTON (CLICK SIMPLE) -->
+    <section class="chapter" data-step="8">
+        <h2 class="ch-title">Mi motivación.</h2>
+        <p class="ch-text">
+            Si hay algo que quiero que entiendas —de esta carta y de todos mis días con vos— es que sos lo más importante que tengo. Que no existe nada que yo no haría para verte sonreír. Que te haría reír mil veces aunque me duela la panza, que te abrazaría hasta quedarme dormido, que pasaría por cualquier cosa si eso significa que vas a estar bien. Verte feliz es, sin exagerar, lo que más disfruto en la vida.
+        </p>
+        <p class="ch-text">
+            Y me encanta, pero me encanta de verdad, compartir todo con vos. Desde lo más grande hasta lo más insignificante. Compartir un viaje, compartir un mate, compartir una tontería en el celu, compartir una preocupación, compartir sueños, compartir proyectos, compartir nuestras risas que a veces parecen hasta exageradas… compartir mi vida con vos se siente tan natural, tan correcto, tan perfecto, que a veces me pregunto cómo hacía antes de conocerte.
+        </p>
+        <p class="ch-text">
+            Y acá también entra algo que sé que es importante: **te convertiste en mi motivación.** En mis días buenos y en mis días malos. En mis proyectos, en mis metas, en mis decisiones. Todo lo que hago, lo hago también pensando en vos, en nosotros, en el futuro que quiero construir con vos. Y sé que suena grande decirlo, pero es la verdad: vos sos parte fundamental de cada paso que doy.
+        </p>
+        <p class="ch-instruction">Hacé clic en el botón para seguir leyendo</p>
+        <div class="reveal-container interaction-area">
+            <button id="revealBtn8" class="action-btn reveal-btn">Elige el Camino Conmigo</button>
+        </div>
+    </section>
+
+    <!-- CAPÍTULO 9: REVEAL BUTTON (CLICK SIMPLE) -->
+    <section class="chapter" data-step="9">
+        <h2 class="ch-title">El mejor final es seguir juntos.</h2>
+        <p class="ch-text">
+            Paloma, amor mío, quiero seguir con vos toda la vida. Quiero que sigamos cumpliendo sueños, creciendo, viajando, riéndonos, armando recuerdos, superando obstáculos, apoyándonos siempre, celebrando nuestras pequeñas victorias, aprendiendo juntos. Quiero que sigamos siendo equipo. Quiero que sigamos eligiéndonos.
+        </p>
+        <p class="ch-text">
+            Quiero que tengamos una vida llena de cosas lindas, de proyectos cumplidos, de momentos que nos marquen. Quiero que cada año que pase miremos para atrás y digamos: “Mirá todo lo que hicimos juntos.” Pero sobre todo quiero mirar hacia adelante y saber que lo mejor todavía está por venir.
+        </p>
+        <p class="ch-instruction">Hacé clic en el botón para el gran final</p>
+        <div class="reveal-container interaction-area">
+            <button id="revealBtn9" class="action-btn reveal-btn">El Gran Final</button>
+        </div>
+    </section>
+
+
+    <!-- CAPÍTULO 10 FINAL: VIDEO -->
+    <section class="chapter" data-step="10">
+        <h2 class="ch-title center final-title">🎬 Gran Final...  🎬</h2>
+
+        <div class="cinema">
+            <!-- RUTA DEL VIDEO FINAL Y CORRECTA: 'REGALO PALO AÑO.mp4' -->
+            <video id="finalVideo" controls preload="metadata" poster="https://placehold.co/800x450/8a1f1f/ffffff?text=Video+Sorpresa">
+                <source src="REGALO PALO AÑO.mp4" type="video/mp4">
+                Tu navegador no soporta el tag de video.
+            </video>
+        </div>
+
+        <p class="ch-text center big-text">
+            Vos sos mi compañera, mi novia, mi amiga, mi cómplice, mi casa, mi sueño cumplido. Y lo que siento por vos, Paloma, es tan grande que a veces me queda enorme para ponerlo en palabras. Pero igual quiero intentarlo: te amo. Te amo con una certeza, con una profundidad y con una intensidad que nunca sentí por nadie.
+            <br><br>
+            Gracias por este primer año, amor. Gracias por elegir este camino conmigo. Gracias por hacerme sentir tan querido, tan acompañado, tan feliz. Y gracias por ser vos.
+            <br><br>
+            Por este año, por los que vienen, y por todos los que quiero vivir a tu lado.
+            <br><br>
+            <span class="signature">Con todo mi corazón, **Patricio** ❤️</span>
+        </p>
+        
+        <div class="actions">
+            <button id="restartBtn" class="action-btn small-btn">Reiniciar Lectura</button>
+            
+            <!-- ✅ CAMBIO CRÍTICO AQUÍ: Botón de descarga de PDF. -->
+            <a href="Carta Regalo aniversario.pdf" download="Carta Regalo aniversario.pdf" class="action-btn small-btn">
+                Descargar Carta (PDF)
+            </a>
+            <!-- ✅ FIN DEL CAMBIO CRÍTICO -->
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
